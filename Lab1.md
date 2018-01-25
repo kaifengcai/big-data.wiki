@@ -1,0 +1,10 @@
+screen shoot:
+![Android Studio](https://github.com/kaifengcai/big-data/blob/master/image/Android%20Studio.png?raw=true)
+![IntelliJ.png](https://github.com/kaifengcai/big-data/blob/master/image/IntelliJ.png?raw=true)
+![PyCharm](https://github.com/kaifengcai/big-data/blob/master/image/PyCharm.png?raw=true)
+![Tensorflow](https://github.com/kaifengcai/big-data/blob/master/image/Tensorflow.png?raw=true)
+![Zenhub](https://github.com/kaifengcai/big-data/blob/master/image/Zenhub%20plugin.png?raw=true)
+![Git desktop](https://github.com/kaifengcai/big-data/blob/master/image/gitHub%20desktop.png?raw=true)
+![python3.6.3](https://github.com/kaifengcai/big-data/blob/master/image/python3.6.3.png?raw=true)
+![sbt](https://github.com/kaifengcai/big-data/blob/master/image/sbt.png?raw=true)
+![spark](https://github.com/kaifengcai/big-data/blob/master/image/spark.png?raw=true)
