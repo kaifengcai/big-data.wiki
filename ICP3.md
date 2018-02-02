@@ -10,12 +10,11 @@ Implement K-Mean Clustering on provided 3D Road Network (North Jutland, Denmark)
 My code for 3 clusters:
 [3 clusters](big-data/ICP3/kMeansClustering)
 Screenshot of output:
-![3 clusters 1](big-data/ICP3/sse_3clusters.png)
-![3 clusters 2](big-data/ICP3/res_cluster_3.png)
+![3 clusters 1](https://github.com/kaifengcai/big-data/blob/master/ICP3/sse_3clusters.png?raw=true)
+![3 clusters 2](https://github.com/kaifengcai/big-data/blob/master/ICP3/res_cluster_3.png?raw=true)
 My code for 4 clusters:
 [4 clusters](big-data/ICP3/kMeansClustering_4cluster)
 Screenshot of output:
-![4 cluster 1](big-data/ICP3/sse_4clusters.png)
-![4 clusters 2](big-data/ICP3/res_cluster_4.png)
-
+![4 clusters 1](https://github.com/kaifengcai/big-data/blob/master/ICP3/sse_4clusters.png?raw=true)
+![4 clusters 2](https://github.com/kaifengcai/big-data/blob/master/ICP3/res_cluster_4.png?raw=true)
 
