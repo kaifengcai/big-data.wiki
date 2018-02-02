@@ -8,6 +8,7 @@ Screenshot of output:
 
 K-Mean Clustering:
 Implement K-Mean Clustering on provided 3D Road Network (North Jutland, Denmark) Data Set.1.Cluster the data into 3 and 4 classes2.Evaluate clustering by computing Within Set Sum of Squared Errors3.Compare their results
+
 My code for 3 clusters:
 [3 clusters](big-data/ICP3/kMeansClustering)
 
