@@ -21,10 +21,13 @@ Show the tensorboard for the task:
 ![tensorboard](https://github.com/kaifengcai/big-data/blob/master/ICP8/screen_shot/tensorboard.png?raw=true)
 
 Compare the Logistic and Softmax Regression:
+
 Logistic regression is a binary classifier. Softmax regression is a multi-class classifier. The number of output layers in softmax regression is equal to the number of the class you want to predict.
 
 Explain the Placeholders and feed_dict:
+
 A placeholder is simply a variable that we will assign data to at a later date. It allows us to create our operations and build our computation graph, without needing the data. In TensorFlow terminology, we then feed data into the graph through these placeholders.
+
 Feeding is a mechanism in the TensorFlow Session API that allows you to substitute different values for one or more tensors at runtime. The feed_dict argument to tf.Session.run is a dictionary that maps tf.Tensor objects to numpy arrays (and some other types), which will be used as the values of those tensors in the execution of a step.
 
 
